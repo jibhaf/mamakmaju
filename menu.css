@@ -1,0 +1,83 @@
+html{
+    height: auto;
+    margin: 0;
+    overflow: hidden;
+}
+
+.menubody {
+    width: 100%;
+    height: calc(100vh - 80px);
+    margin: 0;
+    background: #FF934E;
+    perspective: 1px;
+    transform-style: preserve-3d;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.section1, .section2 {
+    width: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+
+}
+
+.section1{
+    height: 100vh;
+    position: relative;
+}
+
+.section2 {
+  min-height: 100vh;
+}
+
+.sub_bar{
+    position: sticky;
+    top: 0px;
+    z-index: 100;
+}
+
+
+
+.text1,.text2,.text3,.text4{
+    position: absolute;
+    transform: translateZ(-1px);
+    
+
+}
+
+
+.text1 {
+    left: 5%;
+    top: 20%;
+    position: absolute;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 10vw;   
+    color: #556cff;
+    
+    
+}
+
+.text2 {
+    left: 5%;
+    top: 35%;
+    position: absolute;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 10vw;   
+    color: #556cff;
+
+    
+    
+}
+
+.text3 {
+    left: 5%;
+    top: 60%;
+    position: absolute;
+    font-family: 'Franklin Gothic', 'Arial Narrow', Arial, sans-serif;
+    font-size: 10vw;   
+    color: #556cff;
+    text-decoration: underline;
+    
+    
+}
